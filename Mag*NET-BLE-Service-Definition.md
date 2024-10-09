@@ -23,5 +23,10 @@ TODO
 
 Probably we have a way to write to it
 Probably we have a way to read from it
+Probably we need a way to configure certain things
+
+### Security
+
+TODO
 
 ### Design Notes
