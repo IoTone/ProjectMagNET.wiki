@@ -19,7 +19,7 @@ This service will provide the common characteristics for *all* MAG*NET BLE servi
 
 TODO
 
-- MAG*NET CATEGORIES (what kinds of things does it do)
+- MAG*NET CLASSES (what kinds of things does it do)
 
 Probably we have a way to write to it
 Probably we have a way to read from it
