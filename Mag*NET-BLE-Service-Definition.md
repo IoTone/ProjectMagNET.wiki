@@ -1,6 +1,6 @@
 # Overview
 
-Any device can offer/advertise/implement a Mag*NET service.
+Any device can offer/advertise/implement a Mag*NET service.  The purpose of specifying BLE services in a standard way is to give the Mag*NET client a way to dynamically create UIs and connect to a variety of services, regardless of the platform, or even the existence of a formal application.  The device should be able to provide enough details to generate a reasonably good UI experience, and an easier way to consume services of unknown devices.
 
 ## References
 
@@ -11,7 +11,30 @@ Follow the design approach for nRF UART service (https://developer.nordicsemi.co
 
 ## BLE Service Definition
 
-TODO
+Technically the adverts
+## Specification
+
+### Advertisement
+
+- 48bits : advertisement address
+
+### Manufactuerer data
+
+- 22 bytes Manufacturer data.  Unspecified by this specification.  It is up to the device maker to choose what goes into this section.
+
+### Services
+
+- MagNET Accelerometer Service
+- MagNET Barometer Service
+- MagNET Thermometer SErvice
+- MagNET Camera Service
+- MagNET Config Service
+- MagNET GenUI Service
+- MagNET Datasheet Service
+- MagNET Specs Service
+- MagNET DFU Service
+
+## TODO
 
 This service will provide the common characteristics for *all* MAG*NET BLE services.  For devices without BLE, we will provide other approaches.
 
