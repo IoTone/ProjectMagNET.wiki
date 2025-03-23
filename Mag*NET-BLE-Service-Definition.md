@@ -2,6 +2,8 @@
 
 Any device can offer/advertise/implement a Mag*NET service.  The purpose of specifying BLE services in a standard way is to give the Mag*NET client a way to dynamically create UIs and connect to a variety of services, regardless of the platform, or even the existence of a formal application.  The device should be able to provide enough details to generate a reasonably good UI experience, and an easier way to consume services of unknown devices.  Other protocols exist to try to solve the silo / proprietary approaches of big tech, however, this project isn't focused on building a consortium of big tech players.  It intends to provide easy interoperability of personal IoT device,  DIY maker devices, and any company hoping to reduce costs and get to market.
 
+NOTE: This needs to be moved to a versioned document.
+
 ## References
 
 Follow the design approach for nRF UART service (https://developer.nordicsemi.com/nRF_Connect_SDK/doc/v1.7-branch/nrf/libraries/bluetooth_services/services/nus.html) ... how that gets specified.  We need:
@@ -12,6 +14,7 @@ Follow the design approach for nRF UART service (https://developer.nordicsemi.co
 ## Revisions
 
 - v0.0.1 : 10/25/2024 Initial spec service details
+- v0.0.2: 3/23/2025 Add Advertisement updates.
 
 ## BLE Service Definition
 
