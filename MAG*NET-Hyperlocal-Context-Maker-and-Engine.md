@@ -23,3 +23,16 @@ This gathers context from your smart watch/HR monitor.  It will be able to know 
 ### Story 1B: "Build an exercise detection service to log my workout to Bluesky".  
 
 My service will use my phone+smart watch for gathering context.  I use the model I created in step 1A.  No data science and no PhD involved.  I want it to post to Bluesky when I complete a workout and tag my running buddies.  Very easy.  Create the service on your phone, dial in parameters for accuracy, possibly add some windows of time to ignore.
+
+
+## Market Analysis
+
+There are a number of existing products that allow an average data scientist to train a model and deploy.  This process is still somewhat geared towards the skills of data science / ML / embedded developer.  
+
+- https://sensecraft.seeed.cc/ai/#/home
+- https://edgeimpulse.com
+
+These tend to be geared towards B2B use cases, not B2C.   We want to focus on something that is pure B2C use.
+
+- https://zapier.com
+
